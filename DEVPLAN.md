@@ -80,10 +80,13 @@ General rules:
 | 4.4 ✅ | README: purpose, quick start, config reference, data format, the "how to collect evidence" guide (cable, test server, data volume, Breitbandmessung), sample report screenshot. Doxygen with no warnings | low | 1 | technical writing | – | 3.3, 4.1 |
 | 4.5 ✅ | Final review pass: `/security-review` (process spawning, file permissions, service hardening) and `/simplify` | high | 1 | `/security-review`, `/simplify` | – | 4.1 |
 
-## M5: Collecting the evidence (the actual goal)
-| # | Task | Effort | Agents | Skills | HW | Depends |
-|---|---|---|---|---|---|---|
-| 5.1 | Measurement setup: connect carbon to the router by cable, put the contract figures in the config, choose and pin a speed-test server, start the service | low | 1 | – | ✋ cable to router | 4.1 |
-| 5.2 | Campaign: 2–4 weeks of continuous recording. Check `meerkat report` weekly | low | 1 | – | ✋ carbon left on | 5.1 |
-| 5.3 | Official campaign: after about 1–2 weeks of data, run `meerkat advise-bbm`. Run the 30 Breitbandmessung measurements (3 days) in the hours it suggests, while meerkat pauses itself (2.10). Then `meerkat import-bbm` the protocol | low | 1 | – | ✋ carbon + app + cable | 5.2 (≥ 1 week in), 2.10, 3.5, 3.6 |
-| 5.4 | Final report + export bundle (meerkat data + official protocol). Help write the complaint letter: the official finding first, meerkat's long-term data as support | medium | 1 | – | – | 5.2, 5.3, 3.7 |
+## M5: Collecting the evidence
+Not a development task: it is how meerkat is used, on the user's own line. The
+[user manual](docs/manual/USER_MANUAL.md) covers each step:
+
+| # | Step | In the manual |
+|---|---|---|
+| 5.1 | Measurement setup | sections 1 to 3 |
+| 5.2 | Continuous recording for 2–4 weeks | section 4 |
+| 5.3 | Official campaign and import | sections 5 to 7 |
+| 5.4 | Final report, export bundle and complaint | sections 8 and 9 |
