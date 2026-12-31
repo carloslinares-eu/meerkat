@@ -21,7 +21,8 @@ works next to the official *Breitbandmessung* app, not instead of it.
 > **Status:** recording (`run`, `once`, `check`, `pause`), the report,
 > `verify`, `export`, `advise-bbm` and `import-bbm` work, the report shows
 > the official measurements as the legal finding, and releases ship a .deb
-> and a binary. Next: the measurement campaign itself. The plan is in
+> and a binary. To collect evidence on your own line, follow the
+> [user manual](docs/manual/USER_MANUAL.md). The design is in
 > [PLAN.md](PLAN.md) and the task list in [DEVPLAN.md](DEVPLAN.md). How it started: *Origin* below.
 
 [![The top of a sample report: the verdict per direction, the summary and the download speed over two weeks, with the contract lines](docs/sample-report.png)](docs/sample-report.png)

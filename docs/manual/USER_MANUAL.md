@@ -128,14 +128,17 @@ whether the slow hours come back every day. During that time:
 - **Avoid big transfers** on other devices (downloads, backups, 4K
   streaming). You can't stop everything for weeks; note what you can't
   avoid.
-- **Look in now and then:** `meerkat report` (see @ref um_evidence) works
-  at any time, also while the service records.
+- **Look in about once a week:** `meerkat report` (see @ref um_evidence)
+  works at any time, also while the service records.
 
 If Ookla blocks the CLI anyway ("Limit reached"), meerkat backs off by
 itself. It waits 1 hour, then 2, 4, up to 8 hours. Those rows never count
 against the line.
 
 ## 5. Plan the official campaign {#um_plan}
+
+After one to two weeks of recording, ask meerkat when to measure. Keep it
+recording during the campaign too.
 
 ```sh
 meerkat advise-bbm --config /etc/meerkat/config.toml --data-dir /var/lib/meerkat

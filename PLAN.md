@@ -134,7 +134,7 @@ on SIGINT/SIGTERM.
   Desktop-App*: 30 measurements on 3 different calendar days, with at least
   one day between measurements, over a cable. meerkat's long-term data supports
   that campaign and shows the pattern over time, but it doesn't replace it.
-  Task 5.3 runs both. The report wording and thresholds follow the BNetzA
+  The user manual describes how to run both. The report wording and thresholds follow the BNetzA
   rules (see 3.1).
 - **Contract figures:** private; given at run time or in the local
   config file, never committed (see §4).
